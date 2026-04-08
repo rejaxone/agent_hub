@@ -35,3 +35,7 @@ bitget-skill-workspace
 docs/API文档/
 docs/superpowers/*
 docs/plans/
+
+# Python
+__pycache__/
+*.pyc
